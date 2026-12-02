@@ -1,10 +1,13 @@
 ---
 title: Home
 layout: home
+nav_order: 1
 ---
 
-# Test
-## Test
+# Sky Rats <small style="color: grey">Alpha v0.5.0</small>
+by Emily Ahlquist
 
-# Early Access
-This game isn't finished! There's going to be typos, missing features and broken mechanics. If you want to correct a mistake, you can contact me at my email address.
+Sky Rats is a fantasy role playing game about air pirates sailing a vast ocean of clouds, battling an evil empire along the way. It's inspired by Skies of Arcadia, Storm Hawks and Our Flag Means Death. This site contains the most up to date rules for players and narrators to reference. What's described here is intended for the zero edition of the game. Once it's finished, it'll be crunched down into a PDF and published as a pay what you want download on Itch as Sky Rats: Zero Edition.
+
+## Warning
+**This game isn't finished!** There may be broken mechanics, missing content and typos throughout.
