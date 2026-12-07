@@ -10,47 +10,89 @@ nav_order: 3
 If something happens that isn't covered by the core rules, the Narrator has final say.
 
 ## The Conversation
-Sky Rats is played mostly by talking. Unlike a video game where your actions are limited by what the developers thought to implement, role playing games are special in that you can try anything and get a suitably realistic response. It works like this:
-1. The Narrator describes the scenario. *"You stand on the edge of two neighbouring sky islands."*
-2. A Protagonist tells them how they react. *"I take a run up and leap to the other side!"*
-3. If that action involves risk, make an Action Roll to find out what happens. *"That's a four. Conflict."*
-4. Listen to the Narrator dictate the result. *"You only make it as far as the collapsed bridge!"*
+Sky Rats is played mostly by talking. Unlike a video game where your actions are limited by what the developers have scripted, role playing games are special in that you can try anything and get a suitably realistic response. It works like this:
+1. The Narrator sets the stage. *"The soldiers have you surrounded at the edge of the coast, their weapons drawn. A sky island slowly drifts into view behind you."*
+2. A Protagonist tells the Narrator what they'll do. *"I turn tail and make a leap of faith!"*
+3. If that action involves risk, make an Action Roll to find out what happens. *"That's a four, conflict."*
+4. The Narrator tells everyone the result. *"You only make it as far as a collapsed bridge! You catch a frayed rope and cling on for dear life."*
 
-Play continues back and forth like this until everyone agrees the story has reached a suitable climax, such as the crew falling asleep in a pirate-friendly tavern.
+Play continues back and forth like this until everyone agrees the story has reached a suitable climax, such as the crew getting a good night's rest after a difficult heist.
 
 ## Spotlight
-*Taken from The Wildsea by Felix Isaacs*
 
-This is an abstract way of figuring out who the Narrator should give the most attention to in the present moment. The Narrator always has it to start with before it gets fluidly passed around between Protagonists like a football. If you have the Spotlight, you can voluntarily give it to anyone asking for it. If you don’t know who has it, ask the Narrator. If they themselves doesn't know, the Spotlight automatically passes to the Protagonist who's had it the least this session.
+The Spotlight is an abstract way of figuring out who the Narrator should give the most attention to right now. The Narrator always has it to start with before it gets fluidly passed around between Protagonists like a football. If you have the Spotlight, you can voluntarily give it to anyone asking for it. If you don’t know who has it, ask the Narrator. If they themselves doesn't know, the Spotlight automatically passes to the Protagonist who's had it the least this session. A physical token like a glass bead can serve as a physical reminder, but isn't required.
 
 ## Scenes
-*Also featured in The Wildsea as well as Worlds Without Number*
 
-Sessions of Sky Rats are broken into Scenes, just like a TV show! The beginning of a new Scene is when certain Aspects refresh themselves, so watch out for that. Scenes are organised by type and begin with someone using their associated Shout. Each type of Scene is useful for different broad actions the Protagonists are trying to achieve and often has specific procedures or Actions associated with it. For example, peacefully trying to flatter a navy general into making a doomed attack on a featherwyrm's lair probably isn't a Skirmish and probably makes more sense as a Diplomacy Scene instead.
+Sessions of Sky Rats are broken into Scenes, just like episodes of a TV show! The beginning of a new Scene is when certain abilities refresh themselves, so watch out for that. Scenes are organised by type and begin with someone at the table yelling their associated Shout. Each type of Scene is useful for different broad actions the Protagonists are trying to achieve and often has specific procedures or Actions associated with it. For example, peacefully trying to flatter a navy general into making a doomed attack on a featherwyrm's lair probably isn't a Skirmish and makes more sense as a Diplomacy Sene instead.
 
-When a session starts, the game will automatically be assumed to be in the last kind of Scene used during the previous session. If no-one can remember, it's automatically assumed to be a Narrative scene.
+When a session starts, the game will automatically be assumed to be in the last kind of Scene used during the previous session. If no-one can remember, it's automatically assumed to be a Narrative Scene.
 
-### Narrative *"Coast's Clear!"*
+### Narrative - *"Coast's Clear!"*
 *The default Scene type, used for developing the story and characters.*
 
-When there's nothing overly intense happening and it's all plain sailing, you continue The Conversation as usual without any special rules. Wandering around settlements looking for rumours, delving into mysterious ruins outside of combat and mumbling amongst yourselves over an opera performance are all examples of Narrative scenes.
+When there's nothing overly intense happening and it's all plain sailing, you continue [The Conversation](#the-conversation) as usual without any special rules. Wandering around settlements looking for rumours, delving into mysterious ruins outside of combat and mumbling amongst yourselves over an opera performance are all examples of Narrative scenes.
 
-### Skirmish *"Avast!"*
+### Skirmish - *"Avast!"*
 *Used for combat on a human scale.*
 
-Sooner or later, your sailor is going to encounter a problem that’s better solved with cutlasses and muskets rather than words. If it's a battle and it's happening mostly on foot instead of between ships, it's probably a Skirmish. Enraged imperial guards, bubble breathing giant salamanders, pre-calamity drones and even rival air pirates might prompt this kind of scene.
+Sooner or later, your sailor is going to encounter a problem that’s better solved with cutlasses and muskets rather than words. If it's a battle and it's happening mostly on foot instead of between ships, it's probably a Skirmish. Enraged imperial guards, giant salamanders, pre-calamity drones and even rival air pirates might prompt this kind of scene.
 
-A Skirmish is the main type of scene where you'll use the attack and guard actions.
+A Skirmish is the main type of Scene where you'll use the Attack and Guard Actions.
 
-### Skyfight *"Ahoy!"*
-*Used for naval combat fought using vehicles.*
+### Skyfight - *"Ahoy!"*
+*Used for naval scale combat fought using vehicles.*
 
 While exploring, you’re inevitably going to encounter hostility. When you’re steering through stormclouds to evade detection and cannons are blasting across the wind, you’re officially involved in a Skyfight. These scenes typically occur between two vessels as a kind of duel. If you’re trying to take on an entire fleet, it might be better to turn hard to port and flee instead!
 
-### Diplomacy *"Parley!"*
-*For any scene where the crew is trying to negotiate something from an NPC.*
+### Diplomacy - *"Parley!"*
+*For any Scene where the crew is trying to negotiate something from an NPC.*
 
-At any time, even if you’re already in a Skirmish or Skyfight, you can attempt Diplomacy. This type of Scene is employed when another party has something you want, but won’t immediately give. Asking foul captors to hand over the princess, a stardust miner to give you experimental explosives or convincing misinformed villagers into surrender are good examples of Diplomacy.
+At any time, even if you’re already in a [Skirmish](#skirmish---avast) or Skyfight, you can attempt Diplomacy. This type of Scene is employed when another party has something you want, but won’t immediately give. Asking foul captors to hand over the princess, convincing a stardust miner to give you experimental explosives or demanding misinformed villagers into surrender are good examples of Diplomacy.
 
-### Voyage *"Onward!"*
+### Voyage - *"Onward!"*
 When the anchor has been lifted and you’re flying into the great unknown, you’re officially on a Voyage. You’ll decide as a group where you want to go, take turns operating the ship and generally gawk at the sights off the starboard side. Voyages are resolved as a montage of action rolls. Any time you’re on deck and trying to get somewhere new or old, this is the scene you use.
+
+## Shouts
+
+Saying keywords from the following list out loud can alter a Scene or modify a dice roll:
+
+- **Yo-ho:** Grants an Edge on a given Action Roll, but makes non-success results catastrophic.
+- **Avast:** Begins a Skirmish with an enemy you can see within range of your Attack.
+- **Ahoy:** Starts a Skyfight with an opposing vessel or sky monster in firing range.
+- **Parley:** Attempts Diplomacy, but only if the target can both see you and comprehend language.
+- **Onward:** Embarks on or continues an existing Voyage while aboard a sky ship.
+- **Coast’s Clear:** Used by the Narrator to reset the Scene back into a Narrative one.
+
+### Usage
+Anyone at the table can use a Shout at any time, including the Narrator, but only when it would make sense to do so. For example you can't start a Skyfight when no Protagonist is aboard a ship. This also means that in some tense situations like an impending Skirmish, whoever says the keyword first gets to act before anyone else, like a game of Bingo. If the table calls out different Shouts in the same instance, only the first one matters. Every Shout except "Yo-ho" is generally assumed to be in character by default. If a Protagonist is attempting to sneak past someone, this may give away their location!
+
+### Variation
+Differing versions of a Shout also count, so long as the keyword is included somewhere in the role play. A player saying "I want to parley with you" should work the same as saying the word by itself. Players also don't have to raise their voice to use a given Shout so long as other people at the table can hear them.
+
+### When Not to Shout
+If anyone forgets the keyword for a Shout or prefers not to use them, they can always tell the Narrator they'd like to start a specific Scene type directly. They're here to provide a feel of over the top anime action and an explicit bookend to a scene, not to block progress. Saying "yo-ho" to indicate a roll that's being pushed for an Edge is mandatory.
+
+### The Right of Parley
+Parley is unique among the Shouts listed. Everyone in Altalune understands the word and must heed it, unless you're already in a Skirmish or Skyfight with the target. Refusing the right of parley after it's been evoked is a heinous crime, causing any witnesses to immediately brand both you and your crew as enemies of the known world. If voice communication isn't practical, such as being in a loud area or between ships, the next best thing is "showing sisters". Naval slang for curling both hands into a fist and spreading your arms wide. Be careful not to hit any other players or blunt objects when doing this!
+
+![The flag of Orion's Belt, showing a large circle joined by two smaller ones in the top left corner](img/flags/orionsbeltflag.png)
+<caption><em>The Flag of Orion's Belt is often used as a symbol of parley over long distances, and is simple to make a basic version of with limited materials. Sailors often carry the symbol on a handkerchief, just in case.</em></caption>
+
+## Tracks
+
+Tracks are linked strings of circles that are filled to show progress towards an event or goal. When all the circles in a Track are marked, it's said to be "complete". A Track with no boxes marked is "emptied".
+
+To mark a Track, simply draw a line through it on paper to move it closer towards being complete, or erase the rightmost existing mark to begin emptying it. Whether completing a track is good or bad depends on context.
+
+The ship sinks! <img alt="An empty track" src="/img/tracks/track-empty.png" width="64px"> 
+
+↓
+
+*Listing...* <img alt="A marked Track showing two filled segments" src="/img/tracks/track-marked.png" width="64px">
+
+↓
+
+***CRASH!*** <img alt="A full Track with all of its segments marked" src="/img/tracks/track-full.png" width="64px">
+
+Tracks are considered to be public information by default.

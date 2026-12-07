@@ -1,0 +1,9 @@
+Current diplomacy rules are confusing and contradictory
+It's fight first but the way it works right now changes it to be talk first symultaniously
+I need to pick a lane
+The easiest way to fix it is that NPCs who you start fights with don't start parley with you
+Parley should be for preventing fights, not starting them mid fight
+
+Marking off letters in the words intead of having track next to them to show you're exerted
+
+Research Letters of the Marque and include privateers as a playable faction
