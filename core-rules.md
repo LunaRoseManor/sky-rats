@@ -12,9 +12,9 @@ If something happens that isn't covered by the core rules, the Narrator has fina
 ## The Conversation
 Sky Rats is played mostly by talking. Unlike a video game where your actions are limited by what the developers have scripted, role playing games are special in that you can try anything and get a suitably realistic response. It works like this:
 1. The Narrator sets the stage. *"The soldiers have you surrounded at the edge of the coast, their weapons drawn. A sky island slowly drifts into view behind you."*
-2. A Protagonist tells the Narrator what they'll do. *"I turn tail and make a leap of faith!"*
+2. A Protagonist tells the Narrator what they'll do. *"I turn tail and make a running leap of faith!"*
 3. If that action involves risk, make an Action Roll to find out what happens. *"That's a four, conflict."*
-4. The Narrator tells everyone the result. *"You only make it as far as a collapsed bridge! You catch a frayed rope and cling on for dear life."*
+4. The Narrator tells everyone the result. *"You only make it as far as a collapsed bridge! You catch a frayed rope that burns your hands as you grind to a stop and cling on for dear life."*
 
 Play continues back and forth like this until everyone agrees the story has reached a suitable climax, such as the crew getting a good night's rest after a difficult heist.
 
@@ -74,25 +74,53 @@ Differing versions of a Shout also count, so long as the keyword is included som
 If anyone forgets the keyword for a Shout or prefers not to use them, they can always tell the Narrator they'd like to start a specific Scene type directly. They're here to provide a feel of over the top anime action and an explicit bookend to a scene, not to block progress. Saying "yo-ho" to indicate a roll that's being pushed for an Edge is mandatory.
 
 ### The Right of Parley
-Parley is unique among the Shouts listed. Everyone in Altalune understands the word and must heed it, unless you're already in a Skirmish or Skyfight with the target. Refusing the right of parley after it's been evoked is a heinous crime, causing any witnesses to immediately brand both you and your crew as enemies of the known world. If voice communication isn't practical, such as being in a loud area or between ships, the next best thing is "showing sisters". Naval slang for curling both hands into a fist and spreading your arms wide. Be careful not to hit any other players or blunt objects when doing this!
+Parley is unique among the Shouts listed. Everyone in Altalune understands the word and must heed it, unless you're already in a Skirmish or Skyfight with the target. Refusing the right of parley after it's been evoked is a heinous crime, causing any witnesses to immediately brand both you and your crew as enemies of the known world. If voice communication isn't practical, such as being in a loud area or between ships, the next best thing is "showing sisters". Naval slang for curling both hands into a fist, making a cross over your chest with your arms, then spreading them wide at a sloped angle. Be careful not to hit any other players or blunt objects when doing this!
 
 ![The flag of Orion's Belt, showing a large circle joined by two smaller ones in the top left corner](img/flags/orionsbeltflag.png)
 <caption><em>The Flag of Orion's Belt is often used as a symbol of parley over long distances, and is simple to make a basic version of with limited materials. Sailors often carry the symbol on a handkerchief, just in case.</em></caption>
 
 ## Tracks
 
-Tracks are linked strings of circles that are filled to show progress towards an event or goal. When all the circles in a Track are marked, it's said to be "complete". A Track with no boxes marked is "emptied".
+Tracks are linked strings of circles that are gradually filled to show progress on anything from an upcoming invasion to the unlocking of an ancient puzzle box. When all the circles in a Track are marked, it's said to be 'complete'. A Track with no boxes marked is 'empty'. Whether completing a track is good or bad depends on context. Tracks also have a written label next to them to let you know what will happen once they're full. Here's one keeping an eye on an ongoing emergency:
 
-To mark a Track, simply draw a line through it on paper to move it closer towards being complete, or erase the rightmost existing mark to begin emptying it. Whether completing a track is good or bad depends on context.
+**The ship sinks!** <img alt="An empty track" src="/img/tracks/track-empty.png" width="64px"> 
 
-The ship sinks! <img alt="An empty track" src="/img/tracks/track-empty.png" width="64px"> 
+From the label and the amount of circles, you could infer that the ship the track refers to has sustained heavy damage and is going to break apart very soon if the Protagonists don't do something!
 
-↓
+Tracks can have any number of circles, but usually have between 2 and 6. Anything long winded enough to require more than 6 circles probably needs to be broken up into multiple tracks. Something that only requires 1 circle is usually only required for marking an ability on a Protagonist's character sheet that's usable only once per session.
+
+Tracks are also considered to be public information by default. Any player who asks to see how complete a Track is should be allowed to do so.
+
+### Marking Tracks
+
+To mark a Track, simply draw a line through the leftmost empty circle on paper to move it closer towards being complete. Let's use that damaged and sinking ship as an example:
 
 *Listing...* <img alt="A marked Track showing two filled segments" src="/img/tracks/track-marked.png" width="64px">
+→
+**CRASH!** <img alt="A full Track with all of its segments marked" src="/img/tracks/track-full.png" width="64px">
 
-↓
+Here, the track would be marked every so often in real time to drive tension. Providing a ticking clock showing the limited time the crew has to escape to the life rafts and bring innocent lives to safety.
 
-***CRASH!*** <img alt="A full Track with all of its segments marked" src="/img/tracks/track-full.png" width="64px">
+But a track might also be marked after every related Action Roll to show a Protagonist contributing towards a larger project, such as taming a wild animal or snapping someone out of a trance caused by pre-calamity tech. Each time a player does this, they mark between 1 to 3 circles each time depending on the level of success.
 
-Tracks are considered to be public information by default.
+### Clearing a Track
+
+Progress on a Track is temporary. It can backslide, or in the case of tracking damage, be healed. When anyone needs to clear part of a Track, erase the line in the rightmost filled circle.
+
+## Rolling Dice
+
+Sky Rats uses six-sided dice in a dice pool system. Players will only ever have to roll between 1 and 6 dice at any given time. The amount of dice a given player gets to roll depends on the action they're trying to achieve, the current situation, as well as what resources they're expending to make that roll. A player making any kind of roll always has at least one dice in their pool. If a dice pool would be emptied, the final dice remains where it is, but rolls made using it can no longer succeed.
+
+### Dice Notation
+
+Quantities of dice in this game are written like '2d6', where the number on the left shows the amount of dice required and the number on the right indicates how many sides each dice has. Here, the given example would indicate that a player has to roll 2 six-sided dice.
+
+### Who Plays Dice With The Universe?
+Usually, the Protagonists roll all the dice to give the Narrator breathing room to adjudicate, but in some exceptional circumstances something out of the Protagonists' control might need to be left up to chance. In that case, the Narrator might roll 1d6 to determine the fate of that outcome.
+
+### Rule of Risk
+Remember that if a character is attempting something they're mentally and physically able to do without expending effort, or there's no risk involved, they don't have to roll anything. Attempting to bash a door down to rescue someone from a burning building would require the Protagonist to roll dice, but merely opening it while it's unlocked in any normal circumstance won't require anything else.
+
+### Rule of Competancy
+When a Protagonist attempts to do something, if they're trained in that skill and it wouldn't make narrative sense for them to fail, they don't have to roll any dice. A ship's engineer doesn't need to roll to make a routine repair under stress, and the quartermaster doesn't need to roll to make fake paperwork to fool the empire about what cargo their crew has. It just works.
+
