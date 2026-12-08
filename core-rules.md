@@ -101,7 +101,7 @@ To mark a Track, simply draw a line through the leftmost empty circle on paper t
 
 Here, the track would be marked every so often in real time to drive tension. Providing a ticking clock showing the limited time the crew has to escape to the life rafts and bring innocent lives to safety.
 
-But a track might also be marked after every related Action Roll to show a Protagonist contributing towards a larger project, such as taming a wild animal or snapping someone out of a trance caused by pre-calamity tech. Each time a player does this, they mark between 1 to 3 circles each time depending on the level of success.
+But a track might also be marked after every related Action Roll to show a Protagonist contributing towards a larger project, such as taming a wild fish or retooling a ship's engine. Each time a player does this, they mark between 1 to 3 circles each time depending on the level of success.
 
 ### Clearing a Track
 
@@ -119,8 +119,26 @@ Quantities of dice in this game are written like '2d6', where the number on the 
 Usually, the Protagonists roll all the dice to give the Narrator breathing room to adjudicate, but in some exceptional circumstances something out of the Protagonists' control might need to be left up to chance. In that case, the Narrator might roll 1d6 to determine the fate of that outcome.
 
 ### Rule of Risk
-Remember that if a character is attempting something they're mentally and physically able to do without expending effort, or there's no risk involved, they don't have to roll anything. Attempting to bash a door down to rescue someone from a burning building would require the Protagonist to roll dice, but merely opening it while it's unlocked in any normal circumstance won't require anything else.
+Remember that if a task is trivial, or there's no risk involved, players don't have to roll anything. Attempting to bash a door down to rescue someone from a burning building would require the Protagonist to roll dice, but merely opening it while it's unlocked in any normal circumstance won't require any additional procedure.
 
 ### Rule of Competancy
-When a Protagonist attempts to do something, if they're trained in that skill and it wouldn't make narrative sense for them to fail, they don't have to roll any dice. A ship's engineer doesn't need to roll to make a routine repair under stress, and the quartermaster doesn't need to roll to make fake paperwork to fool the empire about what cargo their crew has. It just works.
+When a Protagonist attempts to do something, if they're trained in that skill and it wouldn't make narrative sense for them to fail, they don't have to roll any dice. A ship's engineer doesn't need to roll to make a routine repair under stress and the quartermaster doesn't need to roll to make fake paperwork to fool the empire about what cargo their crew has. It just works.
 
+## Actions
+
+An action is anything a Protagonist wishes to attempt to progress the story. Actions are usually freeform, but the most common ones are grouped into categories, often with their own procedures:
+
+- **Retreat:** Attempt to flee a Scene that's not going your way.
+- **Bag:** Mark your personal Gear resource to summon an item or tool from your inventory.
+- **Attack:** Attempt to use violence to harm or incapacitate an enemy. *(Skirmish only.)*
+- **Guard:** Used to block, parry or avoid incoming damage from an incoming hazard or foe.
+- **Talk:** Use your wit to sway a target's opinion in your favour. *(Diplomacy only.)*
+- **Cast:** Call upon the light of the mystical stars to bend reality to your wishes.
+- **Unleash:** Use your Crisis Trigger to snatch victory from the jaws of defeat. *(Only while your character is in Crisis)*
+- **Assist:** Grant an ally access to your Heart, giving them an Edge to their Action Roll.
+- **Improvise:** Anything not covered by the Actions listed above. *(Default.)*
+
+In addition, there's no strict turn structure governing who can take an action like a board or card game might use. Usually, whoever has the Spotlight has priority over someone who doesn't and gets to take their actions before anyone else. From there, it's up to the Narrator to make sure that actions occur at point that makes sense within the fiction without anyone bickering or stepping on each other's words. Usually, a protagonist's turn to speak in the conversation is their chance to take an action.
+
+### Scope
+The duration of a each Action is an arbitrary stretch of time, but rarely is enough for that character to achieve more than one thing. If an Action's effect is taking so long to resolve that other players at the table don't have the chance to contribute, it's probably too much.
