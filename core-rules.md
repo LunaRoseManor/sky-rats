@@ -20,7 +20,7 @@ Play continues back and forth like this until everyone agrees the story has reac
 
 ## Spotlight
 
-The Spotlight is an abstract way of figuring out who the Narrator should give the most attention to right now. The Narrator always has it to start with before it gets fluidly passed around between Protagonists like a football. If you have the Spotlight, you can voluntarily give it to anyone asking for it. If you don’t know who has it, ask the Narrator. If they themselves doesn't know, the Spotlight automatically passes to the Protagonist who's had it the least this session. A physical token like a glass bead can serve as a reminder, but isn't required.
+The Spotlight is an abstract way of figuring out who the Narrator should give the most attention to right now. The Narrator always has it to start with before it gets fluidly passed around between Protagonists like a football. If you have the Spotlight, you can voluntarily give it to anyone asking for it. If you don’t know who has it, ask the Narrator. If they themselves don't know, the Spotlight automatically passes to the Protagonist who's had it the least this session. A physical token like a glass bead can serve as a reminder, but isn't required.
 
 ## Scenes
 
@@ -48,7 +48,7 @@ While exploring, you’re inevitably going to encounter hostility. When you’re
 ### Diplomacy - *"Parley!"*
 *For any Scene where the crew is trying to negotiate something from an NPC.*
 
-At any time, even if you’re already in a [Skirmish](#skirmish---avast) or Skyfight, you can attempt Diplomacy. This type of Scene is employed when another party has something you want, but won’t immediately give. Asking foul captors to hand over the princess, convincing a stardust miner to give you experimental explosives or demanding misinformed villagers into surrender are good examples of Diplomacy.
+At any time, even if you’re already in a [Skirmish](#skirmish---avast) or Skyfight, you can attempt Diplomacy. This type of Scene is employed when another party has something you want, but won’t immediately give. Asking foul captors to hand over the princess, convincing a stardust miner to give you experimental explosives or demanding for misinformed villagers to surrender are good examples of Diplomacy.
 
 ### Voyage - *"Onward!"*
 When the anchor has been lifted and you’re flying into the great unknown, you’re officially on a Voyage. You’ll decide as a group where you want to go, take turns operating the ship and generally gawk at the sights off the starboard side. Voyages are resolved as a montage of action rolls. Any time you’re on deck and trying to get somewhere new or old, this is the scene you use.
@@ -114,7 +114,7 @@ An action is anything a Protagonist wishes to attempt to progress the story. Act
 - **Retreat:** Attempt to flee a Scene that's not going your way.
 - **Bag:** Mark your personal Gear resource to summon an item or tool from your inventory.
 - **Attack:** Attempt to use violence to harm or incapacitate an enemy. *(Skirmish only.)*
-- **Guard:** Used to block, parry or avoid incoming damage from an incoming hazard or foe.
+- **Guard:** Used to block, parry or avoid incoming damage from a hazard or foe.
 - **Talk:** Use your wit to sway a target's opinion in your favour. *(Diplomacy only.)*
 - **Cast:** Call upon the light of the mystical stars to bend reality to your wishes.
 - **Unleash:** Use your Crisis Trigger to snatch victory from the jaws of defeat. *(Only while your character is in Crisis)*
@@ -142,7 +142,7 @@ Usually, the Protagonists roll all the dice to give the Narrator breathing room 
 Remember that if a task is trivial, or there's no risk involved, players don't have to roll anything. Attempting to bash a door down to rescue someone from a burning cabin would require the Protagonist to roll dice, but merely opening it while it's unlocked in any normal circumstance won't require any additional procedure.
 
 ### Rule of Competancy
-When a Protagonist attempts to do something, if they're trained in that skill and it wouldn't make narrative sense for them to fail, they don't have to roll any dice. A ship's engineer doesn't need to roll to make a routine repair and the quartermaster doesn't need to roll to make fake paperwork to fool the empire about what cargo their crew has. You automatically succeed.
+When a Protagonist attempts to do something, if they're trained in that skill and it wouldn't make narrative sense for them to fail, they don't have to roll any dice. A ship's engineer doesn't need to roll to make a routine repair and neither does the quartermaster to make fake paperwork to fool the empire about what cargo their crew has. You automatically succeed.
 
 ### Cutting
 To cut a die from a dice pool is to remove the highest result shown after it has been rolled. Cut dice are placed to one side of the play area to be used again later, but are otherwise ignored. This matters a lot because the more Snags a Protagonist has in a given moment, the less chance there will be to roll triumph and/or doubles.
@@ -182,4 +182,3 @@ After making an Action Roll, consult the table below to know if you succeeded or
 | 5 to 4      | **Conflict:** You get what you want, but at a terrible price.        |
 | 1 to 3      | **Disaster:** You don't get anything and then things get worse.      |
 | Doubles     | **Twist:** Something unexpected happens. Everyone except the person rolling then has a round table discussion about what that might be. |
-
