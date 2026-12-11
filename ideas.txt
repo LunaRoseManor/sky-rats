@@ -1,9 +1,14 @@
-Current diplomacy rules are confusing and contradictory
-It's fight first but the way it works right now changes it to be talk first symultaniously
-I need to pick a lane
-The easiest way to fix it is that NPCs who you start fights with don't start parley with you
-Parley should be for preventing fights, not starting them mid fight
-
 Marking off letters in the words intead of having track next to them to show you're exerted
 
 Research Letters of the Marque and include privateers as a playable faction
+
+Speaking to the stars in the common tongue requires a roll due to misunderstandings
+Only allows for basic tricks
+There's a star language somewhere that doesn't require a roll
+Empire is trying to destroy star words traditional to communities that are inconvenient to them
+Even worse, calling on specific stars or constellations grant even more power to do specific things
+Calling a star's name allows it to learn your name
+- Weirdington Esq
+
+People keep seeing shouts and wish they did more
+It's a small procedure that deserves to become an expanded mechanic
